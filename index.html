@@ -48,6 +48,21 @@
             <span style="border-color:var(--sea);background:var(--sea-soft)">🤖 AI 셀프리더십 진단<small>30문항 · 연구용 설문 · 새 창에서 열립니다</small></span>
           </a>
         </div>
+        <!-- ===== 16주차 전용 =====
+             이름 칸과 "AI 셀프리더십 진단" 버튼만 보이게 합니다.
+             다시 모든 퀴즈를 보이게 하려면 아래 <style> 블록(이 주석 포함) 전체를 지우세요.
+             아무것도 삭제하지 않고 감추기만 합니다. -->
+        <style id="week16-only">
+          #subject-pick > label,
+          #subject-seg, #subject-seg-2, #subject-seg-3, #subject-seg-4,
+          #subject-soon, #subject-country,
+          #mode-capital, #mode-theory,
+          #start-err,
+          #start-form .toolbar { display: none !important; }
+          #week16-hint[hidden] { display: block !important; }
+        </style>
+        <p class="hint" id="week16-hint" hidden>이름을 쓰고 위 버튼을 누르세요. 설문은 새 창에서 열립니다.</p>
+        <!-- ===== 16주차 전용 끝 ===== -->
         <p class="hint" id="subject-soon" hidden>등급이 아니라 지금 내 위치를 찍는 자가진단입니다. 5점 척도로 솔직하게 답하면 결과와 코멘트가 나옵니다.</p>
         <p class="hint" id="subject-country" hidden>점수가 없는 활동입니다. 15문항에 답하면 나와 가장 잘 맞는 나라 4곳을 수도·국기·음식·관광지·비행시간·사진과 함께 알려 줍니다.</p>
       </div>
